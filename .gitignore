@@ -1,0 +1,36 @@
+# === CMake build dirs ===
+/build/
+/cmake-build-*/
+/out/
+/bin/
+
+# === CMake мусор в корне ===
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+Testing/
+
+# === Артефакты компиляции ===
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.so
+*.dll
+*.dylib
+*.lib
+*.exe
+*.out
+*.log
+
+# === IDE/редакторы ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === ОСный мусор ===
+.DS_Store
+Thumbs.db
